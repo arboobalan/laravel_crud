@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Oswald:wght@200..700&display=swap');
+
+* {
+    font-family: "Aldrich", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.product-images {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+.card {
+    max-width: 50em;
+    flex-direction: row;
+    border: 1px solid #ccc;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+.card img {
+    max-width: 50%;
+    margin: auto;
+    padding: 0.5em;
+    border-radius: 0.7em;
+}
+
+a {
+    text-decoration: none !important;
+}
